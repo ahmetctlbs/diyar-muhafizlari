@@ -32,8 +32,8 @@ th,td{border:1px solid #8886;padding:.5rem .6rem;text-align:left;vertical-align:
 <tr><th>Veri</th><th>Ne zaman</th><th>Neden</th></tr>
 <tr><td>Oyun ilerlemesi (bölüm, kahramanlar, eşyalar, oyun içi para, oynama süresi)</td><td>Misafirken yalnız cihazında, hesapla girince bulutta da</td><td>Oyunun kaldığın yerden sürmesi ve başka cihazda açılabilmesi</td></tr>
 <tr><td>Oyuncu kimliği (rastgele üretilen bir kod)</td><td>Hesapla girince</td><td>Bulut kaydını doğru oyuncuyla eşleştirmek</td></tr>
-<tr><td>Giriş bilgileri (e-posta adresin veya Google, Apple hesabından gelen kimlik bilgisi)</td><td>Hesapla girerken Unity'nin giriş sayfasında</td><td>Kimliğini doğrulamak</td></tr>
-<tr><td>Ulaştığın en ileri aşama ve günlük turnuva puanın</td><td>Hesapla girince</td><td>Sıralama ve turnuva listelerini göstermek</td></tr>
+<tr><td>Giriş bilgisi (Apple'ın bu oyun için ürettiği kimlik kodu; adını ve e-posta adresini istemeyiz)</td><td>Apple ile girerken</td><td>Kimliğini doğrulamak</td></tr>
+<tr><td>Ulaştığın en ileri aşama, günlük turnuva puanın, toplam gücün, seçtiğin profil resmi ve çerçevesi, istersen yazdığın oyuncu ismi</td><td>Hesapla girince</td><td>Sıralama ve turnuva listelerini göstermek</td></tr>
 <tr><td>Reklam verileri (cihazın reklam kimliği, IP adresi ve ondan çıkan yaklaşık konum, cihaz bilgileri, reklamla etkileşimin)</td><td>Reklam yüklenirken ve izlerken, misafirken de</td><td>Google'ın reklam göstermesi, ölçmesi ve kötüye kullanımı önlemesi. İznin varsa sana uygun reklam seçmesi</td></tr>
 <tr><td>Satın alma kaydı (aldığın paket, işlem numarası, cihaz bilgisi)</td><td>Gerçek parayla paket alınca</td><td>Aldığın paketi sana bir kez ve eksiksiz vermek. Satın alma aracını sağlayan Unity bu kaydı ölçüm için de kullanır</td></tr>
 <tr><td>IP adresi</td><td>Unity hizmetlerine bağlanınca</td><td>Bağlantının kurulması ve güvenliği</td></tr>
@@ -43,8 +43,8 @@ th,td{border:1px solid #8886;padding:.5rem .6rem;text-align:left;vertical-align:
 <p>Verileri, sen oyunu kullanırken ve hesabınla girerken elektronik ortamda, otomatik yollarla topluyoruz. Hesap, bulut kaydı, sıralama ve satın alma için hukuki sebep, istediğin hizmetin sana sunulması (KVKK madde 5/2-c). Güvenlik için hukuki sebep, meşru menfaatimiz (KVKK madde 5/2-f). Reklam için izin sorulan yerlerde hukuki sebep, verdiğin izindir.</p>
 <p>Türkiye dahil her ülkede reklamlardan önce iznin sorulur. Kararını oyunda <strong>Hesabım</strong> bölümündeki <strong>Reklam izinleri</strong> düğmesinden değiştirebilirsin. iPhone'da uygulama izleme izni de ayrıca sorulur, telefonun ayarlarından değiştirilir. Android'de reklam kimliğini telefonun ayarlarından silebilirsin.</p>
 <h2>Veriler kimlerle paylaşılıyor?</h2>
-<p>Hesapla girersen günlük turnuva puanın ve ulaştığın en ileri aşama rastgele bir isimle diğer oyunculara görünür.</p>
-<p>Hesap ve bulut kaydı için <strong>Unity Technologies</strong> hizmetlerini kullanıyoruz (Unity Player Accounts, Unity Authentication, Unity Cloud Save, Unity Leaderboards). Giriş sayfasında Google veya Apple'ı seçersen o şirket de girişini kendi politikasına göre işler.</p>
+<p>Hesapla girersen günlük turnuva puanın, ulaştığın en ileri aşama, toplam gücün ve profil resmin diğer oyunculara görünür. İsim yazmadıysan rastgele bir isimle görünürsün. İsim yazdıysan herkes o ismi görür, bu yüzden gerçek adını yazmanı önermeyiz. Uygunsuz bir ismi sıralamada üstüne dokunup gizleyebilir veya bize bildirebilirsin.</p>
+<p>Hesap ve bulut kaydı için <strong>Unity Technologies</strong> hizmetlerini kullanıyoruz (Unity Authentication, Unity Cloud Save, Unity Leaderboards, Unity Cloud Code). Girişi <strong>Apple</strong> yapar ve kendi politikasına göre işler.</p>
 <p>Reklamları <strong>Google AdMob</strong> gösterir. Google'ın bu verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 <p>Ödemeleri <strong>Google Play</strong> ve <strong>App Store</strong> kendi politikalarına göre işler.</p>
 <p>Bu hizmetlerin sunucuları yurt dışında olabilir. Hesapla girdiğinde verilerin bu hizmetleri sunabilmek için yurt dışına aktarılabilir. Misafir oynarsan hesap ve bulut kaydı için veri gönderilmez, ama reklam verileri Google'a gider.</p>
@@ -60,7 +60,7 @@ th,td{border:1px solid #8886;padding:.5rem .6rem;text-align:left;vertical-align:
 </ol>
 <p>Buluttaki kaydın ve oyundaki hesabın hemen silinir ve geri getirilemez. Cihazındaki oyun misafir olarak sürer.</p>
 <p>Oyunu kaldırdıysan <a href="mailto:ahmet.bjk.bjk@gmail.com">ahmet.bjk.bjk@gmail.com</a> adresine yazarak da silme isteyebilirsin. İsteğini en geç 30 gün içinde sonuçlandırırız.</p>
-<p>Girişte açtığın Unity oyuncu hesabı başka oyunlarda da kullanılabildiği için ayrıca durur. Onu <a href="https://player-account.unity.com">player-account.unity.com</a> adresinden yönetebilirsin.</p>
+<p>Apple'ın bu oyuna verdiği giriş izni ayrıca durur. Onu iPhone'unda Ayarlar, adın, Apple ile Giriş Yap yolundan kaldırabilirsin.</p>
 </div>
 <h2>Çocuklar</h2>
 <p>Oyun genel kitleye yöneliktir, 13 yaşından küçük çocuklara yönelik değildir. 13 yaşından küçük bir çocuğun hesap açtığını öğrenirsek hesabı ve buluttaki kaydı sileriz.</p>
